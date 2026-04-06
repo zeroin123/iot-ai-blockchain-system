@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(python src/train.py)",
+      "Bash(pip install:*)",
+      "Bash(npx hardhat:*)",
+      "Bash(python -c \"import pandas, sklearn, joblib, numpy; print\\(''OK''\\)\")",
+      "Bash(pip --version)",
+      "Bash(python -c \":*)",
+      "Bash(python src/evaluate.py)"
+    ]
+  }
+}
